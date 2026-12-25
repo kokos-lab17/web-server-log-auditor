@@ -176,5 +176,5 @@ It demonstrates Python programming, file handling, regular expressions, data ana
 
 \*\*Author:\*\* Khushi Kataria 
 
-\*\*Course:\*\* Harvard CS50x
+\*\*Course:\*\* Harvard CS50P
 
