@@ -24,7 +24,7 @@ A Python-based command-line tool that analyzes web server logs, generates traffi
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/web-server-log-auditor.git
+git clone https://github.com/kokos-lab17/web-server-log-auditor.git
 cd web-server-log-auditor
 ```
 
